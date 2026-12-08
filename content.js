@@ -91,25 +91,25 @@ window.SITE_DATA = {
       "video": "assets/swirler.mp4",
       "poster": "assets/swirler.jpg",
       "link": "",
-      "credit": "Swirler1@95.avi · author-supplied; converted to MP4."
+      "credit": ""
     },
     {
-      "title": "Double-bullet centerbody · G45d",
+      "title": "Double-bullet swirler centerbody swirl combustor. ",
       "label": "Modal dynamics / supplied simulation",
       "description": "Synchronized modal coefficients, phase portraits (Lissajous plots) and instantaneous axial-velocity contours for the single- and double-helix oscillatory components.",
       "video": "assets/double-bullet.mp4",
       "poster": "assets/g45.jpg",
       "link": "",
-      "credit": "P3_animations / stacked_output_G45d.mp4"
+      "credit": ""
     },
     {
-      "title": "Cylindrical centerbody · G45dCB",
+      "title": "Cylindrical swirler centerbody swirl combustor",
       "label": "Modal dynamics / supplied simulation",
       "description": "Companion visualization for a cylindrical centerbody. Compare the temporal trajectories and axial-velocity field against the double-bullet case; these animations are illustrative and do not themselves establish modal independence.",
       "video": "assets/cylindrical.mp4",
       "poster": "assets/g45cb.jpg",
       "link": "",
-      "credit": "P3_animations / stacked_output_G45dCB.mp4"
+      "credit": ""
     },
     {
       "title": "Two-mode versus four-mode double helix",
@@ -309,21 +309,21 @@ window.SITE_DATA = {
   "people": [
     {
       "name": "Rohit Kumar Bhande",
-      "group": "PhD · ongoing",
+      "group": "PhD · ongoing (registered in Dept of Fuel Minerals and Metallurgical Engineering, IITISM Dhanbad)",
       "topic": "Numerical modelling of hydrocyclones",
       "detail": "IIT (ISM) Dhanbad · principal supervisor; joint supervision with IIT Kharagpur and Curtin University."
     },
     {
       "name": "Rakshit Gulati",
-      "group": "PhD · ongoing",
+      "group": "PhD · ongoing (registered in Dept of Mechanical Engineering, IIT Delhi)",
       "topic": "Coherent structures in confined reacting and non-reacting swirling flows",
       "detail": "IIT Delhi / UQIDAR · joint supervision."
     },
     {
       "name": "Ratnesh Pathak",
-      "group": "PhD · ongoing",
+      "group": "PhD · ongoing (registered in Dept of Mechanical Engineering, IITISM Dhanbad)",
       "topic": "High-fidelity entrained-flow reactor simulations",
-      "detail": "IIT (ISM) Dhanbad · joint supervision; LOTUS-ASPIRE research visit planned."
+      "detail": "IIT (ISM) Dhanbad · joint supervision; LOTUS-ASPIRE research visit planned under co-supervision of Prof. Hiroaki Watanabe, Kyushu University."
     },
     {
       "name": "Sandeep Kumar",
@@ -491,7 +491,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Postdoctoral offers",
-      "detail": "Washington University in St. Louis (May 2023) and Kyushu University (Aug 2023)."
+      "detail": "Washington University in St. Louis (May 2023) and Kyushu University (Aug 2023).\n"
     }
   ],
   "service": [
@@ -501,7 +501,7 @@ window.SITE_DATA = {
     },
     {
       "title": "Student mentoring and campus service",
-      "detail": "Warden, Jasper Hostel (Jul 2024–Jun 2025); mentor to eight B.Tech. students (since May 2024, per CV)."
+      "detail": "Warden, Jasper Hostel (Jul 2024–Jun 2025); mentor to eight B.Tech. students (since May 2024)."
     }
   ],
   "conferences": [
