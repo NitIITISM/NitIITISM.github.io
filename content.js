@@ -132,7 +132,7 @@ window.SITE_DATA = {
       "label": "Open research output / Zenodo",
       "description": "Both reconstructions of the m = 2 oscillatory group reveal two helical strands; retaining four modes improves strand continuity without introducing additional azimuthal structures. The source notes independent colour scales. LES at inlet Reynolds number 20,773.",
       "video": "assets/two-and-four-modes.mp4",
-      "poster": "assets/two-and-four-modes.png",
+      "poster": "assets/two-and-four-modes.png?v=2",
       "link": "https://doi.org/10.5281/zenodo.22165314",
       "credit": "Gulati, Sahu, Klimenko & Kumar (2026), Zenodo. DOI: 10.5281/zenodo.22165314. Supplementary material for a submitted AFMC2026 paper."
     }
