@@ -38,7 +38,7 @@ window.SITE_DATA = {
       "date": "Mar 2026",
       "title": "Pressurized drop tube reactor patent application published",
       "detail": "Indian application 202411063747, filed through IIT Delhi.",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ag-exLQAAAAJ&citation_for_view=ag-exLQAAAAJ:_kc_bZDykSQC"
+      "link": "https://search.patentassist.ai/patents/in/202411063747"
     }
   ],
   "research": [
@@ -53,7 +53,7 @@ window.SITE_DATA = {
     {
       "title": "Turbulent combustion & clean energy",
       "label": "02 / Energy conversion",
-      "description": "Entrained-flow furnaces and gasifiers, ammonia/coal and biomass co-combustion, pollutant formation, slagging, high-pressure conversion and burner design.",
+      "description": "Entrained-flow furnaces and gasifiers, coal and biomass co-combustion, pollutant formation, slagging, high-pressure conversion and burner design.",
       "image": "assets/gasifier.webp",
       "caption": "Sahu et al., Energy (2022), Fig. 5.",
       "link": "https://doi.org/10.1016/j.energy.2022.123975"
@@ -61,25 +61,41 @@ window.SITE_DATA = {
     {
       "title": "Modal analysis & data-driven CFD",
       "label": "03 / Computational methods",
-      "description": "Spectral modal decomposition, oscillatory-mode grouping, coherent-structure reconstruction, dynamical systems, data-driven enhancement of low-resolution high-Reynolds-number simulations and LLM-assisted simulation interpretation.",
+      "description": "Spectral modal decomposition, oscillatory-mode grouping, coherent-structure reconstruction, dynamical systems and LLM-assisted simulation interpretation.",
       "image": "assets/g45.jpg",
-      "caption": "Author-supplied G45d simulation animation frame.",
-      "link": "https://zenodo.org/records/22165314"
+      "caption": "Soon to be submitted to Physical Review Fluids",
+      "link": ""
     },
     {
       "title": "Multiphase flows & separation",
       "label": "04 / Industrial applications",
-      "description": "Hydrocyclone air-core dynamics, flow split and separation; particle-laden swirling flows and particle sequestration.",
-      "image": "assets/coal-feed.webp",
-      "caption": "Particle-laden gasifier example: Sahu et al., Combustion Science and Technology (2024), Fig. 3.",
-      "link": "https://doi.org/10.1080/00102202.2022.2157210"
+      "description": "Hydrocyclone air-core dynamics, flow split and separation",
+      "image": "assets/hydrocyclone.webp",
+      "caption": "Sahu et al., Accepted in FMFP (2026)",
+      "link": ""
     },
     {
       "title": "High-pressure solid-fuel kinetics",
       "label": "05 / Experimental thermofluids",
       "description": "Pressurized drop tube reactor development, near-entrained-flow kinetics of solid fuels and thermochemical characterization.",
       "image": "assets/reactor.webp",
-      "caption": "Related computational reactor research: Sahu et al., Thermal Science and Engineering Progress (2023), Fig. 8.",
+      "caption": "Indian patent publication 202411063747",
+      "link": "https://search.patentassist.ai/patents/in/202411063747"
+    },
+    {
+      "title": "Particle-size and entrained flow reactors",
+      "label": "06/CRZ size and particle size in EFR",
+      "description": "Interplay of CRZ size, particle size and char conversion in entrained flow reactors",
+      "image": "assets/coal-feed.webp",
+      "caption": "Sahu et al., Combustion Science and Technology (2024), Fig. 3",
+      "link": "https://doi.org/10.1080/00102202.2022.2157210"
+    },
+    {
+      "title": "Pressurized gaseous combustion ",
+      "label": "07/ Retrofitting EFR for gaseous combustion",
+      "description": "Response of pressurized gaseous combustion to pressure, type of fuel, swirl strength and mass flow rate.",
+      "image": "assets/pressurized-gaseous-combustion.webp",
+      "caption": "Sahu et al., Thermal Science and Engineering Progress (2023), Fig. 8.",
       "link": "https://doi.org/10.1016/j.tsep.2023.101811"
     }
   ],
@@ -87,7 +103,7 @@ window.SITE_DATA = {
     {
       "title": "Vortex structures in a swirl combustor",
       "label": "3D flow visualization",
-      "description": "Spatial evolution of the vortical structures and a cross-sectional vorticity field within the combustor. Author-supplied simulation visualization.",
+      "description": "Spatial evolution of the vortical structures and a cross-sectional vorticity field within the combustor. ",
       "video": "assets/swirler.mp4",
       "poster": "assets/swirler.jpg",
       "link": "",
@@ -115,8 +131,8 @@ window.SITE_DATA = {
       "title": "Two-mode versus four-mode double helix",
       "label": "Open research output / Zenodo",
       "description": "Both reconstructions of the m = 2 oscillatory group reveal two helical strands; retaining four modes improves strand continuity without introducing additional azimuthal structures. The source notes independent colour scales. LES at inlet Reynolds number 20,773.",
-      "video": "https://zenodo.org/records/22165314/files/final_labeled.mp4?download=1",
-      "poster": "",
+      "video": "assets/two-and-four-modes.mp4",
+      "poster": "assets/two-and-four-modes.jpg",
       "link": "https://doi.org/10.5281/zenodo.22165314",
       "credit": "Gulati, Sahu, Klimenko & Kumar (2026), Zenodo. DOI: 10.5281/zenodo.22165314. Supplementary material for a submitted AFMC2026 paper."
     }
@@ -292,7 +308,7 @@ window.SITE_DATA = {
     "published": "6 March 2026",
     "inventors": "Mayank Kumar and Nitesh Kumar Sahu",
     "description": "Experimental reactor facility developed at IIT Delhi to investigate solid-fuel kinetics at elevated pressure under near-entrained-flow conditions. Developed during doctoral and postdoctoral work as part of a sponsored research project.",
-    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ag-exLQAAAAJ&citation_for_view=ag-exLQAAAAJ:_kc_bZDykSQC"
+    "link": "https://search.patentassist.ai/patents/in/202411063747"
   },
   "labs": [
     {
@@ -545,7 +561,7 @@ window.SITE_DATA = {
       "authors": "M. Mahato, N. K. Sahu",
       "venue": "IFP 2026",
       "status": "Presented Jan 2026; proceedings awaited",
-      "link": ""
+      "link": "https://arxiv.org/abs/2603.08360"
     },
     {
       "title": "A computational study of entrained flow furnace with swirl burner configuration and low turbulence intensity flow",
